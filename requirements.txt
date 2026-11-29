@@ -1,0 +1,9 @@
+
+numpy
+pandas
+plotly-express
+matplotlib
+scikit-learn
+keras
+tensorflow
+optuna
