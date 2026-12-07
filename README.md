@@ -8,9 +8,9 @@ Repository for dataset 9, "Melbourne Pedestrian Count"
 - Kayla-Jane Kanga
 
 ## 1. Problem Statement
-Accurate short-term forecasting of urban foot traffic is essential for smart-city operations, including public transit scheduling, crowd management, municipal resource allocation, and retail staffing. However, city-level pedestrian counts exhibit complex multi-scale seasonality (daily rush-hour peaks, overnight lulls, and weekday vs. weekend shifts) alongside irregular spikes and long-term structural shifts.
+As Melbourne grows, pedestrian traffic increases and places greater demand on urban infrastructure and transit systems. Understanding and anticipating hourly, weekly, and seasonal foot-traffic trends enables urban planners to allocate resources more effectively, manage crowd flow, and plan infrastructure improvements.
 
-In this project, we formulate univariate, one-step-ahead hourly time-series forecasting: given the past **24 hours** of pedestrian counts at a city sensor, predict the pedestrian count for the next hour. Under a single, leakage-free chronological evaluation protocol (60% train / 20% validation / 20% test), we systematically benchmark a traditional naive baseline against six deep learning architectures—MLP, 1D CNN, SimpleRNN, LSTM, TCN, and Transformer—to evaluate the trade-offs between forecasting accuracy, computational cost, and reliability.
+In this project, we formulate a univariate, one-step-ahead hourly time-series forecasting task: given the past **24 hours** of pedestrian counts at a city sensor, predict the pedestrian count for the next hour. Under a single, leakage-free chronological evaluation protocol (60% train / 20% validation / 20% test), we systematically benchmark a traditional naive baseline against six deep learning architectures—MLP, 1D CNN, SimpleRNN, LSTM, TCN, and Transformer—to evaluate the trade-offs between forecasting accuracy, computational cost, and reliability.
 
 ---
 
