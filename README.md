@@ -109,4 +109,4 @@ Because exhaustive Grid Search and Optuna tuning take several hours, all winning
 |  | **Stage 3 Subtotal** *(19 min 37.8 s)* | **1,177.8** | 
 | **Total** | **Full Notebook (Excluding HPO)** *(2 hr 26 min 5.8 s)* | **8,765.8** | 
 
-> **Note on Full Runtime (Including All HPO Cells):** Re-running every Grid Search and Optuna hyperparameter tuning cell across all six model families adds several additional hours of compute time *(replace with exact total if timed, e.g., ~7+ hours total)*.
+> **Note on Full Runtime (Including All HPO Cells):** Re-running every Grid Search and Optuna hyperparameter tuning cell across all six model families adds several additional hours of compute time.
